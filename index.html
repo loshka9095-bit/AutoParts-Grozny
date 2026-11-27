@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827"><title>AutoParts — автомагазин</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">A</span><span>Auto<span>Parts</span><small>АВТОЗАПЧАСТИ И АКСЕССУАРЫ</small></span></a>
+  <nav><a href="#catalog">Каталог</a><a href="#advantages">О магазине</a><a href="#contacts">Контакты</a></nav>
+  <button class="cart-button" id="openCart">Корзина <b id="cartCount">0</b></button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">НАДЁЖНЫЕ ДЕТАЛИ. УВЕРЕННОСТЬ В ДОРОГЕ.</p>
+    <h1>Всё для вашего<br><em>автомобиля.</em></h1>
+    <p class="hero-text">Запчасти, расходники и аксессуары в одном месте. Найдите нужную деталь быстро и удобно.</p>
+    <a class="primary-link" href="#catalog">Перейти в каталог <span>→</span></a>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-disc">AP</div><div class="hero-tag">AUTO<br>PARTS</div></div>
+</section>
+<section class="search-section" id="catalog">
+  <div><p class="eyebrow">НАШ АССОРТИМЕНТ</p><h2>Каталог товаров</h2></div>
+  <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Поиск по названию или артикулу..."></div>
+</section>
+<div class="filters" id="filters"></div>
+<section class="product-grid" id="productGrid"></section>
+<section class="advantages" id="advantages">
+  <div><span>01</span><h3>Удобный поиск</h3><p>Находите товары по названию, категории или артикулу.</p></div>
+  <div><span>02</span><h3>Понятные цены</h3><p>Стоимость каждого товара указана в рублях.</p></div>
+  <div><span>03</span><h3>Простой заказ</h3><p>Добавляйте товары в корзину и отправляйте заявку.</p></div>
+</section>
+<section class="contact" id="contacts"><div><p class="eyebrow">МЫ НА СВЯЗИ</p><h2>Нужна помощь с выбором?</h2><p>Свяжитесь с нами — поможем найти подходящие запчасти.</p></div><a href="mailto:hello@autoparts.example">Написать нам ↗</a></section>
+</main>
+<footer><span>© <span id="year"></span> AutoParts</span><span>Демо-магазин · Каталог можно редактировать в app.js</span></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="cart-panel" id="cartPanel" aria-label="Корзина"><div class="cart-head"><h2>Ваша корзина</h2><button id="closeCart" aria-label="Закрыть">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-bottom"><div class="total"><span>Итого</span><b id="cartTotal">0 ₽</b></div><button class="checkout" id="checkout">Оформить заявку</button><small>Демо-режим: заказ не отправляется на сервер.</small></div></aside>
+<div class="modal" id="orderModal"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><p class="eyebrow">ЗАЯВКА НА ЗАКАЗ</p><h2>Оставьте контакты</h2><form id="orderForm"><label>Ваше имя<input required name="name" placeholder="Как к вам обращаться"></label><label>Телефон<input required name="phone" type="tel" placeholder="+7 ___ ___-__-__"></label><label>Комментарий<textarea name="comment" rows="3" placeholder="Уточнения по заказу"></textarea></label><button class="checkout">Подготовить заявку</button></form><p id="formMessage" class="form-message"></p></div></div>
+<script src="app.js"></script>
+</body></html>
