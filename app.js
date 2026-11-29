@@ -7,7 +7,7 @@ const products = [
  {id:6,name:"Щётки стеклоочистителя",category:"Аксессуары",sku:"AP-ACC-012",price:1100,icon:"🚘"},
  {id:7,name:"Антифриз, 5 л",category:"Масла и жидкости",sku:"AP-COOL-005",price:950,icon:"💧"},
  {id:8,name:"Аккумулятор 60 А·ч",category:"Электрика",sku:"AP-BAT-060",price:7800,icon:"🔋"}
-];
+]; {id:9,name:"Автомобильная лампа H7",category:"Электрика",sku:"AP-LAMP-007",price:750,icon:"💡"}
 const money = n => new Intl.NumberFormat("ru-RU").format(n)+" ₽";
 let activeCategory="Все товары", cart={};
 const categories=["Все товары",...new Set(products.map(p=>p.category))];
